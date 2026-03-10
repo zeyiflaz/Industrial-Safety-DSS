@@ -1,0 +1,20 @@
+# Visual Studio geçici dosyaları
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+
+# Python geçici dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+python-analizi/.ipynb_checkpoints/
+
+# Veritabanı (İsteğe bağlı - Eğer DB'yi manuel yükleyeceksen buraya ekleme)
+# *.db
